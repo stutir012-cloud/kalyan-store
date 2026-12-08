@@ -27,9 +27,7 @@ button { color: inherit; }
 .site-header { height: 78px; padding: 0 7.2%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(32,53,45,.1); }
 .wordmark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 18px; font-weight: 500; letter-spacing: -.7px; }
 .wordmark strong { font-weight: 800; }
-.wordmark-mark { width: 25px; height: 25px; position: relative; display: inline-flex; align-items: flex-end; justify-content: center; gap: 2px; padding-bottom: 4px; border: 1.5px solid var(--green); border-radius: 50%; }
-.wordmark-mark span { width: 3px; border-radius: 4px; background: var(--green); }
-.wordmark-mark span:nth-child(1) { height: 7px; }.wordmark-mark span:nth-child(2) { height: 11px; }.wordmark-mark span:nth-child(3) { height: 6px; }
+.wordmark-mark { width: 27px; height: 27px; display: inline-grid; flex: 0 0 27px; place-items: center; border-radius: 8px; background: #416da8; color: #fff; font-family: var(--display); font-size: 15px; font-weight: 800; letter-spacing: -.5px; line-height: 1; }
 .desktop-nav { display: flex; gap: 38px; margin-left: 80px; color: #526057; font-size: 13px; }
 .desktop-nav a:hover, .text-link:hover { color: var(--rust); }
 .header-visit { font-size: 12px; font-weight: 700; border-bottom: 1px solid var(--green); padding: 9px 0; }
